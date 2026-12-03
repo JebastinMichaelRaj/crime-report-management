@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample output | Crime Report Management</title><link rel="stylesheet" href="assets/style.css">
+<style>.note{background:#FFF8DC;border:1px solid #E3C987;padding:10px 14px;margin:16px 0;border-radius:4px;font-size:14px}.bars{display:grid;gap:8px}.bar2{display:grid;grid-template-columns:150px 1fr 30px;gap:10px;align-items:center;font-size:14px}.bar2 i{display:block;height:14px;background:var(--blue)}</style></head><body>
+<header class="top"><div class="wrap bar"><span class="brand"><span class="mark"></span>Crime Report Desk</span>
+<nav><a class="on">Dashboard</a><a>Case files</a><a>Users</a><a>Audit log</a><a>Export CSV</a><span class="who">Asha Raman (admin)</span><a>Sign out</a></nav></div></header>
+<main class="wrap"><div class="note">Sample output: static preview of the admin dashboard and a case file, using made-up data. The live app generates these pages from MySQL.</div>
+<h1>Dashboard</h1>
+<div class="stats"><div class="stat"><b>128</b>Total complaints</div><div class="stat"><b>41</b>Open cases</div><div class="stat"><b>17</b>Under investigation</div><div class="stat"><b>68%</b>Resolution rate</div></div>
+<div class="grid2"><section class="card"><h2>Complaints by category</h2><div class="bars">
+<div class="bar2">Theft<i style="width:92%"></i>34</div><div class="bar2">Fraud / Cyber crime<i style="width:76%"></i>28</div><div class="bar2">Assault<i style="width:46%"></i>17</div><div class="bar2">Harassment<i style="width:38%"></i>14</div><div class="bar2">Vandalism<i style="width:30%"></i>11</div><div class="bar2">Other<i style="width:24%"></i>9</div></div></section>
+<section class="card"><h2>Complaints per month</h2><svg viewBox="0 0 400 170" width="100%"><polyline fill="#B3561E22" stroke="#B3561E" stroke-width="3" points="10,150 10,110 75,95 140,100 205,60 270,70 335,35 390,45 390,150"/><g font-size="11" fill="#5E6B78"><text x="5" y="166">Jun</text><text x="70" y="166">Jul</text><text x="135" y="166">Aug</text><text x="200" y="166">Sep</text><text x="265" y="166">Oct</text><text x="330" y="166">Nov</text></g></svg></section></div>
+<section class="card"><h2>Recent complaints</h2><div class="scroll"><table><tr><th>Reference</th><th>Title</th><th>Priority</th><th>Status</th><th>Officer</th><th>Filed</th></tr>
+<tr><td><a href="#case">CRM-2026-7F3A21</a></td><td>Two-wheeler stolen from market parking</td><td><span class="prio p-high">High</span></td><td><span class="badge s-investigating">Investigating</span></td><td>SI Karthik</td><td>28 Nov 2026</td></tr>
+<tr><td><a href="#case">CRM-2026-B90C44</a></td><td>UPI fraud, Rs 18,000 lost</td><td><span class="prio p-critical">Critical</span></td><td><span class="badge s-under_review">Under review</span></td><td>SI Meena</td><td>27 Nov 2026</td></tr>
+<tr><td><a href="#case">CRM-2026-1D5E08</a></td><td>Wall damaged by vandals</td><td><span class="prio p-low">Low</span></td><td><span class="badge s-submitted">Submitted</span></td><td>Unassigned</td><td>26 Nov 2026</td></tr>
+<tr><td><a href="#case">CRM-2026-C2A9F7</a></td><td>Mobile phone snatched near bus stand</td><td><span class="prio p-medium">Medium</span></td><td><span class="badge s-resolved">Resolved</span></td><td>SI Karthik</td><td>21 Nov 2026</td></tr></table></div></section>
+<h1 id="case">Case file</h1>
+<div class="head"><div><h2 style="font-size:24px">Two-wheeler stolen from market parking</h2><p class="muted">Reference <b>CRM-2026-7F3A21</b> &middot; Theft</p></div><div><span class="badge s-investigating">Investigating</span> <span class="prio p-high">High</span></div></div>
+<div class="grid3"><div><section class="card"><h2>Complaint details</h2><dl><dt>Incident date</dt><dd>27 Nov 2026</dd><dt>Location</dt><dd>Old Bus Stand Road, Thanjavur</dd><dt>Assigned officer</dt><dd>SI Karthik</dd><dt>Complainant</dt><dd>R. Priya &middot; priya@example.com</dd></dl>
+<h3>Description</h3><p>Parked my scooter near the vegetable market at 6 pm. When I returned at 7:15 pm it was gone. The handle lock was engaged.</p></section>
+<section class="card"><h2>Investigation timeline</h2><ol class="timeline">
+<li><div class="tl-h"><span class="badge s-investigating">Investigating</span> <b>SI Karthik</b> <span class="muted">(officer) &middot; 29 Nov 2026, 11:20</span></div><p>CCTV footage requested from two shops on the road.</p></li>
+<li><div class="tl-h"><span class="badge s-investigating">Investigating</span> <b>SI Karthik</b> <span class="muted">(officer) &middot; 29 Nov 2026, 09:05</span> <span class="tag">Internal note</span></div><p>Similar theft pattern in two other complaints this month. Checking for a link.</p></li>
+<li><div class="tl-h"><span class="badge s-under_review">Under review</span> <b>Asha Raman</b> <span class="muted">(admin) &middot; 28 Nov 2026, 10:00</span></div><p>Assigned to officer SI Karthik.</p></li>
+<li><div class="tl-h"><span class="badge s-submitted">Submitted</span> <b>R. Priya</b> <span class="muted">(citizen) &middot; 28 Nov 2026, 08:42</span></div><p>Complaint submitted by citizen.</p></li></ol></section></div>
+<aside><section class="card"><h2>Evidence</h2><ul class="files"><li><a>rc_book_copy.pdf</a></li><li><a>parking_spot.jpg</a></li></ul></section>
+<section class="card"><h2>Update case</h2><label>Status<select><option>Investigating</option></select></label><label>Note<textarea rows="3"></textarea></label><label class="chk"><input type="checkbox"> Internal note (hidden from the citizen)</label><button class="btn">Save update</button></section></aside></div>
+</main><footer class="foot"><div class="wrap">Crime Report Management System &middot; PHP &amp; MySQL</div></footer></body></html>
